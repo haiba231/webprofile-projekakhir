@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Pembuka - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layar-transisi"></div>
+
+    <svg style="display: none;">
+        <filter id="efek-air">
+            <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="40" xChannelSelector="R" yChannelSelector="B" />
+        </filter>
+    </svg>
+
+    <div class="genangan-air" id="puddleContainer"></div>
+
+    <canvas id="fogCanvas"></canvas>
+
+    <div class="konten">
+        <h3>SELAMAT DATANG</h3>
+        <a href="utama.html" class="tombol-hal-utama">HALAMAN UTAMA</a>
+        <p>Klik untuk berkenalan lebih dekat!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

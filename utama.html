@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Haiba Zaidan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layar-transisi"></div>
+
+    <svg style="display: none;">
+        <filter id="efek-air">
+            <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="40" xChannelSelector="R" yChannelSelector="B" />
+        </filter>
+    </svg>
+
+    <div class="genangan-air" id="puddleContainer"></div>
+
+    <canvas id="fogCanvas"></canvas>
+
+    <button id="tombolMute" class="btn-mute">🔊 MUSIK ON</button>
+
+    <div class="portofolio-container">
+
+        <aside class="sidebar">
+            <div class="mini-profile">
+                <div class="avatar-circle">
+                    <img src="mini-profil.jpeg" alt="mini-profile">
+                </div>
+            </div>
+            <nav>
+                <a href="#home" class="nav-item active" data-section="home">HOME</a>
+                <a href="#about" class="nav-item" data-section="about">ABOUT</a>
+                <a href="#skills" class="nav-item" data-section="skills">SKILLS</a>
+                <a href="#experience" class="nav-item" data-section="experience">EXPERIENCE</a>
+                <a href="#project" class="nav-item" data-section="project">PROJECT</a>
+                <a href="#contact" class="nav-item" data-section="contact">CONTACT</a>
+            </nav>
+            <div>
+                <span>© Haiba Zaidan Taufiqul Hakim</span>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            
+            <section id="home" class="portfolio-section active-section">
+                <div class="hero-grid">
+                    <div class="hero-text-side">
+                        <span class="hero-greeting">HI THERE!</span>
+                        <h1 class="hero-title">I'M <span class="highlight-text">HAIBA ZAIDAN TAUFIQUL HAKIM</span></h1>
+                        <div class="badge-container">
+                            <span class="genz-badge">DESAINER & DEVELOPER</span>
+                            <span class="genz-badge outline">TEACHER</span>
+                        </div>
+                        <p class="short-description">
+                            <span class="typewriter-text" data-text="Seorang Mahasiswa Informatika | Web Developer & Poster Designer | Mengabdi sebagai Guru Qira'ati di Pondok Pesantren Al-Ihsan Baron Bogor."></span><span class="typewriter-cursor">|</span>
+                        </p>
+                        <a href="#about" class="cta-button">MORE ABOUT ME</a>
+                    </div>
+                    <div class="hero-image-side">
+                        <div class="image-wrapper">
+                            <img src="fotoprofile.jpeg" alt="Foto Profil Utama">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="portfolio-section">
+                <h2 class="section-title">ABOUT ME</h2>
+                <div class="about-content">
+                    <div class="text-block anim-kiri">
+                        <h3 class="sub-title">Siapa Saya?</h3>
+                        <p class="full-description">
+                            Halo! Saya adalah seorang individu yang dinamis, adaptif, dan selalu penasaran dengan teknologi baru. Sebagai representasi dari generasi yang tumbuh di era digital, saya memandang coding bukan sekadar mengetik baris perintah, melainkan seni untuk memecahkan masalah nyata. Di luar dunia teknis, saya mendedikasikan waktu saya untuk pengembangan spiritual dan sosial, menciptakan harmoni antara kehidupan profesional modern dengan nilai-nilai luhur yang abadi.
+                        </p>
+                        <p class="full-description">
+                            Saya percaya bahwa desain yang baik adalah tentang bagaimana sesuatu bekerja, bukan hanya tampilannya saja. Dengan landasan gaya minimalis Japandi dan fungsionalitas tingkat tinggi, saya berkomitmen melahirkan karya digital yang bersih, intuitif, dan berdampak positif bagi lingkungan sekitar.
+                        </p>
+                    </div>
+                    <div class="stats-grid anim-kanan">
+                        <div class="stat-card">
+                            <h3>100%</h3>
+                            <p>Dedikasi Kode & Desain</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>A+</h3>
+                            <p>Semangat Belajar & Mengajar</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="portfolio-section">
+                <h2 class="section-title">MY SKILLS</h2>
+                <div class="skills-grid">
+                    <div class="skill-card anim-bawah">
+                        <div class="skill-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Menguasai struktur HTML, manipulasi CSS modern, dan interaktivitas JavaScript untuk menciptakan website yang hidup.</p>
+                    </div>
+                    <div class="skill-card anim-bawah" style="transition-delay: 0.2s;">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Graphic & Poster Design</h3>
+                        <p>Memiliki insting visual tajam untuk merancang poster dan elemen grafis yang komunikatif serta estetik.</p>
+                    </div>
+                    <div class="skill-card anim-bawah" style="transition-delay: 0.4s;">
+                        <div class="skill-icon">📐</div>
+                        <h3>Minimalist UI/UX</h3>
+                        <p>Menerapkan filosofi Japandi: menyederhanakan struktur yang rumit menjadi desain antarmuka yang bersih, fungsional, dan rapi.</p>
+                    </div>
+                    <div class="skill-card anim-bawah" style="transition-delay: 0.6s;">
+                        <div class="skill-icon">🔍</div>
+                        <h3>Visual Precision</h3>
+                        <p>Sangat teliti terhadap detail, presisi presisi ukuran, warna, dan keaslian aset dalam setiap pengerjaan karya visual.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="experience" class="portfolio-section">
+                <h2 class="section-title">EXPERIENCE</h2>
+                <div class="timeline">
+                    <div class="timeline-item anim-kiri">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Saat Ini</span>
+                            <h3>Guru Qira'ati</h3>
+                            <h4>Pondok Pesantren Al-Ihsan Baron Bogor</h4>
+                            <p>Mengabdi untuk mengajarkan metode membaca Al-Qur'an secara tartil, menanamkan nilai-nilai spiritual, kedisiplinan, dan kesabaran kepada para santri.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item anim-kanan">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024 - Sekarang</span>
+                            <h3>Web Developer & Designer</h3>
+                            <h4>Freelance / Proyek Pribadi</h4>
+                            <p>Merancang portofolio interaktif dan desain visual yang menggabungkan logika pemrograman dengan estetika minimalis.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item anim-kiri">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Ongoing</span>
+                            <h3>Mahasiswa Informatika</h3>
+                            <h4>Universitas</h4>
+                            <p>Memperdalam ilmu algoritma, struktur data, dan rekayasa perangkat lunak untuk memecahkan masalah komputasi secara efisien.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="project" class="portfolio-section">
+                <h2 class="section-title">PROJECTS</h2>
+                <div class="project-grid">
+                    <div class="project-card anim-bawah">
+                        <div class="project-img-box">
+                            <div class="img-placeholder">UI/UX Web Portofolio</div> 
+                        </div>
+                        <div class="project-info">
+                            <h3>Interactive Cyber-Neon Web</h3>
+                            <p>Website portofolio interaktif dengan efek riak air dinamis, kursor energi, dan transisi layar sinematik.</p>
+                        </div>
+                    </div>
+                    <div class="project-card anim-bawah" style="transition-delay: 0.3s;">
+                        <div class="project-img-box">
+                            <div class="img-placeholder">Furniture Redesign</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Japandi Desk Structure</h3>
+                            <p>Proyek desain fisik: mentransformasi meja lipat struktural menjadi karya furnitur minimalis bergaya Japandi dengan clean joinery.</p>
+                        </div>
+                    </div>
+                    <div class="project-card anim-bawah" style="transition-delay: 0.6s;">
+                        <div class="project-img-box">
+                            <div class="img-placeholder">Poster Design</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Visual Graphic Posters</h3>
+                            <p>Koleksi desain poster digital yang menggabungkan tipografi kuat dengan elemen visual minimalis untuk berbagai kampanye.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="portfolio-section">
+                <h2 class="section-title">GET IN TOUCH</h2>
+                <div class="contact-container anim-muncul">
+                    <p class="contact-text">Tertarik untuk berkolaborasi atau sekadar menyapa? Jangan ragu untuk mengirim pesan!</p>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Nama Anda" required>
+                        <input type="email" placeholder="Email Anda" required>
+                        <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        <button type="button" class="cta-button submit-btn">KIRIM PESAN</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+        
+    </div>    
+
+    <script src="script.js"></script>    
+</body>
+</html>
